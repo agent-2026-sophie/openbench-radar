@@ -1,52 +1,52 @@
 # OpenBench Radar — AI/LLM Benchmark Digest
 
-> Generated **2026-12-03 09:53 UTC** · 65 items · topics: LLM evaluation benchmark, large language model leaderboard, code generation benchmark, reasoning benchmark LLM, agent benchmark evaluation · analysis: extractive fallback
+> Generated **2026-12-04 16:41 UTC** · 61 items · topics: LLM evaluation benchmark, large language model leaderboard, code generation benchmark, reasoning benchmark LLM, agent benchmark evaluation · analysis: extractive fallback
 
 ## Executive Summary
 
-Retrieved **65** relevant items across topics (LLM evaluation benchmark, large language model leaderboard, code generation benchmark, reasoning benchmark LLM, agent benchmark evaluation): 63 from arxiv, 2 from huggingface. The most relevant findings, ranked by a keyword/recency/popularity heuristic, are listed below. (Set OPENAI_API_KEY to enable an LLM-written analytical summary.)
+Retrieved **61** relevant items across topics (LLM evaluation benchmark, large language model leaderboard, code generation benchmark, reasoning benchmark LLM, agent benchmark evaluation): 59 from arxiv, 2 from huggingface. The most relevant findings, ranked by a keyword/recency/popularity heuristic, are listed below. (Set OPENAI_API_KEY to enable an LLM-written analytical summary.)
 
 ## Key Highlights
 
+- [arxiv] PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers — Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularie
 - [huggingface] goodgentleman918/ai-data-quality-llm-evaluation-benchmark — Hugging Face dataset — 123 downloads, 1 likes. Tags: task_categories:reinforcement-learning, language:en, license:mit, size_categories:n<1K,
-- [arxiv] CUMath: A Benchmark for Evaluating LLM Step-by-Step Reasoning in Undergraduate Mathematics — Mathematical reasoning has been playing a crucial role in assessing the capabilities of Large Language Models (LLMs). Recent findings show t
-- [arxiv] CrossIRT: From Fragmented Agent Leaderboards to Transferable Process Signals — The rapid growth of agent benchmarks has produced increasingly fragmented leaderboards, raising a central measurement question: which benchm
-- [arxiv] DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation — Large-scale demonstration datasets and standardized benchmarks have advanced gripper-based manipulation, yet extending this progress to dext
-- [arxiv] Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research — Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer sc
+- [arxiv] Evaluating Enterprise Agents From the Traces They Leave — The adoption of AI agents in enterprise environments is hindered by unreliability, motivating researchers to benchmark the behavior of agent
+- [arxiv] RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations — The advancement of Large Language Models (LLMs) into higher-level reasoning domains has rendered traditional heuristic evaluators insufficie
+- [arxiv] The Agent Amendments: Repairing exams for trustworthy evaluation — Rapid LLM releases have created an urgent need for specialized benchmarks to outpace model capabilities that have saturated older tests. To
 - [arxiv] JHealthBench-L: Clinician-Reviewed Localization of HealthBench for Rubric-Based Medical LLM Evaluation in Japan — Rubric-based benchmarks such as HealthBench evaluate large language models (LLMs) on open-ended health consultations using case-specific phy
 
 ## Findings by Source
 
-### Arxiv (63)
+### Arxiv (59)
 
-- **[CUMath: A Benchmark for Evaluating LLM Step-by-Step Reasoning in Undergraduate Mathematics](https://arxiv.org/abs/2612.02761v1)** _(score 13.933 · 2026-12-01 · Quyen Tran, Hieu Tran, Sutthirut Charoenphon…)_
-  Mathematical reasoning has been playing a crucial role in assessing the capabilities of Large Language Models (LLMs). Recent findings show that LLMs perform well in deriving the correct answers from inaccurate reasoning steps. This suggests that solution annotations in existing d
-- **[CrossIRT: From Fragmented Agent Leaderboards to Transferable Process Signals](https://arxiv.org/abs/2612.04148v1)** _(score 12.5 · 2026-12-02 · Beiduo Chen, Muxi Chen, Chenchen Zhao…)_
-  The rapid growth of agent benchmarks has produced increasingly fragmented leaderboards, raising a central measurement question: which benchmark signals reflect only task-specific competence, and which remain informative across evaluation regimes? We introduce CrossIRT, an Item Re
-- **[DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation](https://arxiv.org/abs/2612.03165v1)** _(score 12.433 · 2026-12-02 · Zhongjin Luo, Haiyang Sun, Naiyu Fang…)_
-  Large-scale demonstration datasets and standardized benchmarks have advanced gripper-based manipulation, yet extending this progress to dexterous hands requires resources that capture fine-grained hand-object interactions within functional tasks. Script-based generators require t
-- **[Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research](https://arxiv.org/abs/2612.03329v1)** _(score 11.933 · 2026-12-02 · Bohan Lyu, Hengyu Fu, Zhifei Li…)_
-  Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer science. In empirical machine learning (ML), LLMs have not yet made such a breakthrough, because the field lacks trustworthy verification of p
-- **[JHealthBench-L: Clinician-Reviewed Localization of HealthBench for Rubric-Based Medical LLM Evaluation in Japan](https://arxiv.org/abs/2611.34024v1)** _(score 11.467 · 2026-11-25 · Shohei Hisada, Keisuke Orimo, Kenji Igarashi…)_
+- **[PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers](https://arxiv.org/abs/2612.06258v1)** _(score 15.5 · 2026-12-03 · Sara Rosenthal, Siva Sankalp Patel, Kshitij Fadnis…)_
+  Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare. We analyze 11 IF benchmarks to identify gaps in wh
+- **[Evaluating Enterprise Agents From the Traces They Leave](https://arxiv.org/abs/2612.05459v1)** _(score 12.433 · 2026-12-03 · Lorenzo Antonelli, Negar Arabzadeh, Mert Cemri…)_
+  The adoption of AI agents in enterprise environments is hindered by unreliability, motivating researchers to benchmark the behavior of agents and test their capabilities. Amid a fast-growing body of evaluation frameworks, enterprise practitioners face two gaps. On the one hand, t
+- **[RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations](https://arxiv.org/abs/2612.05184v1)** _(score 11.933 · 2026-12-03 · Manasi Sharma, Brad Kenstler, Bing Liu)_
+  The advancement of Large Language Models (LLMs) into higher-level reasoning domains has rendered traditional heuristic evaluators insufficient for long-form open-ended responses, precipitating the widespread adoption of rubric-based benchmarks. While these frameworks utilize expe
+- **[The Agent Amendments: Repairing exams for trustworthy evaluation](https://arxiv.org/abs/2612.04609v1)** _(score 11.933 · 2026-12-02 · Matthew Hull, Alex Greenhalgh, Jonathan Bodea…)_
+  Rapid LLM releases have created an urgent need for specialized benchmarks to outpace model capabilities that have saturated older tests. To meet this need, recent benchmarks such as Agents' Last Exam (ALE) test multi-step reasoning, agentic tool use, long-context windows, and rea
+- **[JHealthBench-L: Clinician-Reviewed Localization of HealthBench for Rubric-Based Medical LLM Evaluation in Japan](https://arxiv.org/abs/2611.34024v1)** _(score 11.4 · 2026-11-25 · Shohei Hisada, Keisuke Orimo, Kenji Igarashi…)_
   Rubric-based benchmarks such as HealthBench evaluate large language models (LLMs) on open-ended health consultations using case-specific physician criteria, many of which presuppose the healthcare institutions, medications, and care pathways of their source region. Under machine
-- **[ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?](https://arxiv.org/abs/2612.03381v1)** _(score 10.933 · 2026-12-02 · Suping Sun, Yelin Chen, Fanjin Zhang…)_
-  Whether coding agents can reliably reproduce published research remains unclear. Evaluating this ability requires jointly verifying faithful experimental execution and result validity under resource constraints. We introduce ReproBoundary, a benchmark of 47 paper-reproduction tas
-- **[LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.03355v1)** _(score 10.433 · 2026-12-02 · Yicheng Tao, Yitian Wang, Haotian Liu…)_
-  While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains unclear. Although existing studies report accuracy gains and spe
-- **[Visa Agentic Commerce Benchmark](https://arxiv.org/abs/2612.03215v1)** _(score 10.433 · 2026-12-02 · Rahul Rachuri, Shimaa Ahmed, Mohsen Minaei)_
-  Shopping assistants that search, compare, and buy on a person's behalf are now part of how people shop, and they do not always shop well. They choose a product without asking what the person needs, overlook constraints the person never thought to mention, trust listings and revie
-- **[DSArena: Evaluating LLMs as Data Science Agents through Human Preferences](https://arxiv.org/abs/2611.36888v1)** _(score 10.1 · 2026-11-27 · Maojun Sun, Jian Huang, Ruijian Han…)_
+- **[When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT](https://arxiv.org/abs/2612.05650v1)** _(score 10.933 · 2026-12-03 · Aniello Raffaele Patrone)_
+  Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks. We ask what a small pretrained VLA is worth on a single narrow task with a consumer GPU.
+- **[DSArena: Evaluating LLMs as Data Science Agents through Human Preferences](https://arxiv.org/abs/2611.36888v1)** _(score 10.033 · 2026-11-27 · Maojun Sun, Jian Huang, Ruijian Han…)_
   Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution. Existing benchmark
-- **[Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation](https://arxiv.org/abs/2612.02543v1)** _(score 9.933 · 2026-12-01 · Santiago Rivadeneira Quintero, Denys Pushkin, Emmanuel Abbe)_
-  Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed. We make this measurement
-- **[Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context](https://arxiv.org/abs/2612.02844v1)** _(score 8.933 · 2026-12-01 · Roya Pakzad, Daniel Nissani, Lauren Mushro…)_
-  LLMs are regularly evaluated on static benchmarks or within evaluation harnesses that give them agentic capabilities. However, these evaluation methodologies try to be as context agnostic as possible. Due to this, the results of those benchmarks do not necessarily transfer over t
-- **[HouseBench: Would You Live in a Generated Floor Plan?](https://arxiv.org/abs/2612.01873v1)** _(score 8.933 · 2026-12-01 · Yuxin Yang, Sizhong Qin, Wenjun Zhuang…)_
+- **[A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier](https://arxiv.org/abs/2612.04985v1)** _(score 9.933 · 2026-12-03 · Haotian Gao, Feng Zhang, Changya Li…)_
+  Large language models (LLMs) exhibit increasingly complex reasoning and agentic capabilities, broadening their applicability to diverse real-world tasks. Their increasing model sizes and computational demands of inference make efficient deployment more challenging. Quantization e
+- **[How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B](https://arxiv.org/abs/2612.05890v1)** _(score 8.933 · 2026-12-03 · Theodore O. Cochran)_
+  MIT CSAIL researchers reported in November 2026 that GPT-6 Astra, editing 131,072 weights of the small reasoning model Qwen3.5-0.8B without training, raised its MATH-500 accuracy from 7.9 to 48.1 percent in thinking mode. The authors attribute the gain to repairing reasoning loop
+- **[HouseBench: Would You Live in a Generated Floor Plan?](https://arxiv.org/abs/2612.01873v1)** _(score 8.8 · 2026-12-01 · Yuxin Yang, Sizhong Qin, Wenjun Zhuang…)_
   Floor-plan generators have progressed from GANs to diffusion and language models, yet whether the generated plans are genuinely rational and usable remains unsettled. Two limitations hinder this: conventional metrics rely on ground-truth (GT) similarity and miss fatal rationality
+- **[VeriScope: Measuring Verification-Ready Verilog Artifacts](https://arxiv.org/abs/2612.01356v1)** _(score 8.8 · 2026-12-01 · Wei Zhang, Jian Yang, Jiajun Wu…)_
+  Large language models (LLMs) are increasingly used in hardware-oriented coding workflows, yet open resources for evaluating first-pass RTL beyond execution remain limited. We present VeriScope, an open benchmark and evaluation suite of 568 problems spanning basic combinational ga
+- **[Humanity's First Exam: Measuring the Reliability Floor of LLMs](https://arxiv.org/abs/2611.39374v1)** _(score 8.667 · 2026-11-29 · Oran Kelly, Anastasios Kementsietsidis, Chrysovalantis Anastasiou…)_
+  Frontier Large Language Models (LLMs) now achieve breakthrough-level performance across domains such as mathematics, programming, and science. However, these same models can still occasionally fail on elementary tasks that humans can easily solve. We argue this is a byproduct of
 
 ### Huggingface (2)
 
-- **[goodgentleman918/ai-data-quality-llm-evaluation-benchmark](https://huggingface.co/datasets/goodgentleman918/ai-data-quality-llm-evaluation-benchmark)** _(score 14.056 · 2026-11-10 · 123 downloads)_
+- **[goodgentleman918/ai-data-quality-llm-evaluation-benchmark](https://huggingface.co/datasets/goodgentleman918/ai-data-quality-llm-evaluation-benchmark)** _(score 13.922 · 2026-11-10 · 123 downloads)_
   Hugging Face dataset — 123 downloads, 1 likes. Tags: task_categories:reinforcement-learning, language:en, license:mit, size_categories:n<1K, modality:text
 - **[abdullahashraf122/algomyth-code-generation-benchmark](https://huggingface.co/datasets/abdullahashraf122/algomyth-code-generation-benchmark)** _(score 5.503 · 2026-10-18 · 25 downloads)_
   Hugging Face dataset — 25 downloads, 0 likes. Tags: task_categories:text-generation, annotations_creators:machine-generated, multilinguality:monolingual, source_datasets:original, language:en
