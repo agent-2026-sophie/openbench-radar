@@ -1,6 +1,6 @@
 # OpenBench Radar — AI/LLM Benchmark Digest
 
-> Generated **2026-12-22 15:36 UTC** · 64 items · topics: LLM evaluation benchmark, large language model leaderboard, code generation benchmark, reasoning benchmark LLM, agent benchmark evaluation · analysis: extractive fallback
+> Generated **2026-12-23 15:33 UTC** · 64 items · topics: LLM evaluation benchmark, large language model leaderboard, code generation benchmark, reasoning benchmark LLM, agent benchmark evaluation · analysis: extractive fallback
 
 ## Executive Summary
 
@@ -8,48 +8,48 @@ Retrieved **64** relevant items across topics (LLM evaluation benchmark, large l
 
 ## Key Highlights
 
-- [arxiv] The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge — LLM judges are increasingly used to rank systems and validate claimed improvements, but their validation often reduces to a single question:
 - [arxiv] BenchPress: Evaluation Planning with Cognitive-Ability Tags Aligned to LLM Benchmark Score Patterns — As the ecosystem for evaluating Large Language Models (LLMs) expands, selecting the right benchmarks has become a decision-making bottleneck
 - [arxiv] LawBranch: Branch-Aware Evaluation of Multi-Turn Legal Consultation — Large language models (LLMs) hold promise for making legal consultation more accessible. In realistic legal consultation, however, user quer
 - [arxiv] RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement — Foundation-model agents are increasingly evaluated on long-horizon research and engineering tasks in which they must build, measure, and rev
 - [huggingface] goodgentleman918/ai-data-quality-llm-evaluation-benchmark — Hugging Face dataset — 29 downloads, 1 likes. Tags: task_categories:reinforcement-learning, language:en, license:mit, size_categories:n<1K,
-- [arxiv] HOP-CAT: Higher-Order Profile-Constrained Adaptive Testing for Efficient Multidomain LLM Evaluation — Evaluating large language models (LLMs) on modern benchmarks often requires answering a large number of questions (items), making evaluation
+- [arxiv] ThinkVoice-Santral: A Turkish Call Center ASR Evaluation Set — As voice agents and call center analytics become widespread, it is increasingly important to assess how automatic speech recognition (ASR) s
+- [arxiv] Same Image, Different Ranking: Task Formulation Matters in MLLM Evaluation — Multimodal Large Language Models (MLLMs) are typically evaluated using benchmark scores that are often interpreted as stable measures of mod
 
 ## Findings by Source
 
 ### Arxiv (62)
 
-- **[The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge](https://arxiv.org/abs/2612.34382v1)** _(score 15.433 · 2026-12-21 · Adrián Ghajari, Alejandro Benito-Santos, Víctor Fresno)_
-  LLM judges are increasingly used to rank systems and validate claimed improvements, but their validation often reduces to a single question: how well do judge scores correlate with aggregated human ratings? We argue that this question is too fragile. A judge can correlate with hu
-- **[BenchPress: Evaluation Planning with Cognitive-Ability Tags Aligned to LLM Benchmark Score Patterns](https://arxiv.org/abs/2612.33010v1)** _(score 15.367 · 2026-12-20 · Giyoon Jang, Seonghyeon Cho, Doyun Kim…)_
+- **[BenchPress: Evaluation Planning with Cognitive-Ability Tags Aligned to LLM Benchmark Score Patterns](https://arxiv.org/abs/2612.33010v1)** _(score 15.3 · 2026-12-20 · Giyoon Jang, Seonghyeon Cho, Doyun Kim…)_
   As the ecosystem for evaluating Large Language Models (LLMs) expands, selecting the right benchmarks has become a decision-making bottleneck. While existing leaderboards and frameworks partially alleviate this, they do not directly support constructing evaluation sets tailored to
-- **[LawBranch: Branch-Aware Evaluation of Multi-Turn Legal Consultation](https://arxiv.org/abs/2612.33931v1)** _(score 13.933 · 2026-12-21 · Hui Liu, Yifan Bai, Xuhan Li…)_
+- **[LawBranch: Branch-Aware Evaluation of Multi-Turn Legal Consultation](https://arxiv.org/abs/2612.33931v1)** _(score 13.867 · 2026-12-21 · Hui Liu, Yifan Bai, Xuhan Li…)_
   Large language models (LLMs) hold promise for making legal consultation more accessible. In realistic legal consultation, however, user queries are often initially underspecified and incomplete, so legal experts must ask clarification questions over multiple turns to elicit missi
-- **[RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](https://arxiv.org/abs/2612.23623v1)** _(score 13.533 · 2026-12-15 · Kaizhi Xu, Xiaohan Wang, Yuliang Zhang…)_
+- **[RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](https://arxiv.org/abs/2612.23623v1)** _(score 13.467 · 2026-12-15 · Kaizhi Xu, Xiaohan Wang, Yuliang Zhang…)_
   Foundation-model agents are increasingly evaluated on long-horizon research and engineering tasks in which they must build, measure, and revise candidate solutions over hours of execution, a core ingredient of recursive self-improvement (RSI). Existing benchmarks each cover only
-- **[HOP-CAT: Higher-Order Profile-Constrained Adaptive Testing for Efficient Multidomain LLM Evaluation](https://arxiv.org/abs/2612.33769v1)** _(score 11.933 · 2026-12-21 · Chengyuan Yao, Weixuan Xiao, Renzhe Yu)_
-  Evaluating large language models (LLMs) on modern benchmarks often requires answering a large number of questions (items), making evaluation costly. Existing efficient evaluation methods typically reduce this burden by selecting small subsets of items to estimate overall benchmar
-- **[Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality](https://arxiv.org/abs/2612.33656v1)** _(score 11.933 · 2026-12-20 · Maria Ivanova, Vitaly Kadulin, Dmitrii Babaev)_
-  Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured p
-- **[Same Agent, Different Conclusion: Why Recovery-Method Evaluation Is Underspecified](https://arxiv.org/abs/2612.34839v1)** _(score 11.933 · 2026-12-21 · Ruofan Xing, Yangbo Wei, Xuan Zhang…)_
-  Tool-using agents recover from execution failures by retrying a call or switching tools, which is what lets one finish in a complex environment. Every comparison of such methods is scored by a rule that either counts the calls or ignores them, and each case can decide the result.
-- **[Same Image, Different Ranking: Task Formulation Matters in MLLM Evaluation](https://arxiv.org/abs/2612.29722v1)** _(score 11.733 · 2026-12-17 · Aviya Maimon, Issar Tzachor, Amir David Nisan Cohen…)_
+- **[ThinkVoice-Santral: A Turkish Call Center ASR Evaluation Set](https://arxiv.org/abs/2612.36347v1)** _(score 11.933 · 2026-12-22 · Bilal Emir Uçar, Mert Sefa Yavuz, Nur Hazal Çufalcı…)_
+  As voice agents and call center analytics become widespread, it is increasingly important to assess how automatic speech recognition (ASR) systems perform on customer calls. Widely used benchmarks are of limited value for this purpose: a system that achieves a low error rate on c
+- **[Same Image, Different Ranking: Task Formulation Matters in MLLM Evaluation](https://arxiv.org/abs/2612.29722v1)** _(score 11.667 · 2026-12-17 · Aviya Maimon, Issar Tzachor, Amir David Nisan Cohen…)_
   Multimodal Large Language Models (MLLMs) are typically evaluated using benchmark scores that are often interpreted as stable measures of model capability. In this work we demonstrate inconsistencies in the VLM/MLLM performance measures in popular benchmarks. Instead, rankings ten
-- **[Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation](https://arxiv.org/abs/2612.28509v1)** _(score 11.667 · 2026-12-17 · Zekai Sun, Huanjie Wang, Yuhua Wen…)_
+- **[Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation](https://arxiv.org/abs/2612.28509v1)** _(score 11.6 · 2026-12-17 · Zekai Sun, Huanjie Wang, Yuhua Wen…)_
   Recent audio-language models show strong performance on long-form audio tasks, and large language model (LLM)-based judges are widely used to evaluate such benchmarks. However, a subtle but critical flaw undermines the reliability of this evaluation pipeline: as generated text le
-- **[RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://arxiv.org/abs/2612.12838v1)** _(score 11.567 · 2026-12-08 · Xinyu Ye, Kaiwen Xiong, Haoqin Tu…)_
-  Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observ
-- **[Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity](https://arxiv.org/abs/2612.35267v1)** _(score 10.5 · 2026-12-21 · Zahra Dehghanighobadi, Kilian Rueß, Jarno Tuominen…)_
-  One psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform), and helpers. Current creativity benchmarks for large language models (LLMs) vary
-- **[SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing](https://arxiv.org/abs/2612.35160v1)** _(score 10.5 · 2026-12-21 · Zhixin Cai, Zhangchi Feng, Yangyifei Luo…)_
-  In academic writing, researchers use large language models to draft new passages and revise existing prose. These diverse uses blur the boundary between human and AI writing, complicating the detection of AI-generated academic text. Despite extensive research on AI-generated text
+- **[How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use](https://arxiv.org/abs/2612.28037v1)** _(score 10.1 · 2026-12-17 · Sirisilp Kongsilp)_
+  Small on-device language models meet unfamiliar tools and often cannot send data away for retraining, so they would have to learn on the job. Such learning has mostly been studied in large models, one method at a time. We build an evaluation protocol and measure the learning pote
+- **[CFR-bench: A benchmark for evaluating large language models on complex code reasoning](https://arxiv.org/abs/2612.36165v1)** _(score 9.933 · 2026-12-22 · Ye Cao, Jiabao Zeng, Yujie Zheng…)_
+  Reasoning about code is an important capability of large language models (LLMs). Many existing benchmarks focus on individual functions, testing how well models predict inputs and outputs or whether the code they generate is functionally correct. These tasks offer limited coverag
+- **[Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs](https://arxiv.org/abs/2612.36361v1)** _(score 9.933 · 2026-12-22 · TRI Raiden Team, Anthony Liang, Isabella Huang…)_
+  Progress in robot learning relies on collecting demonstrations and evaluating policies, and both demand substantial engineering effort before producing results. We present Raiden, an open-source toolkit for bimanual YAM arms that lowers this cost on both sides. For data collectio
+- **[Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents](https://arxiv.org/abs/2612.37536v1)** _(score 9.0 · 2026-12-22 · Heng You, Jinyi Liu, Haoran Li…)_
+  Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We pr
+- **[Decision Model for Automatic Short Answer Grading](https://arxiv.org/abs/2612.36396v1)** _(score 8.933 · 2026-12-22 · Michael Lawrence Castanares, Princess Angel Ventures, Allan Tan)_
+  Scaling Automated Short Answer Grading (ASAG) across diverse student responses remains challenging because generative Large Language Models (LLMs) have high response latency and cost in production. Decision Models (DMs) offer a fast, low-cost alternative by framing assessment as
+- **[Title Anchors Help, Tested Co-occurrence Edges Do Not: A Component Analysis of LLM-Free Entity Graphs on Wikipedia Multi-Hop Benchmarks](https://arxiv.org/abs/2612.36692v1)** _(score 8.433 · 2026-12-22 · Yawar Azad)_
+  Graph-based retrieval for multi-hop question answering often builds entity graphs with large language models (LLMs). We ask which components of an LLM-free passage-entity graph, built from named-entity mentions and walked with personalized PageRank from dense seeds, improve retri
 
 ### Huggingface (2)
 
-- **[goodgentleman918/ai-data-quality-llm-evaluation-benchmark](https://huggingface.co/datasets/goodgentleman918/ai-data-quality-llm-evaluation-benchmark)** _(score 12.713 · 2026-11-10 · 29 downloads)_
+- **[goodgentleman918/ai-data-quality-llm-evaluation-benchmark](https://huggingface.co/datasets/goodgentleman918/ai-data-quality-llm-evaluation-benchmark)** _(score 12.646 · 2026-11-10 · 29 downloads)_
   Hugging Face dataset — 29 downloads, 1 likes. Tags: task_categories:reinforcement-learning, language:en, license:mit, size_categories:n<1K, modality:text
-- **[abdullahashraf122/algomyth-code-generation-benchmark](https://huggingface.co/datasets/abdullahashraf122/algomyth-code-generation-benchmark)** _(score 5.507 · 2026-10-18 · 72 downloads)_
-  Hugging Face dataset — 72 downloads, 0 likes. Tags: task_categories:text-generation, annotations_creators:machine-generated, multilinguality:monolingual, source_datasets:original, language:en
+- **[abdullahashraf122/algomyth-code-generation-benchmark](https://huggingface.co/datasets/abdullahashraf122/algomyth-code-generation-benchmark)** _(score 5.507 · 2026-10-18 · 71 downloads)_
+  Hugging Face dataset — 71 downloads, 0 likes. Tags: task_categories:text-generation, annotations_creators:machine-generated, multilinguality:monolingual, source_datasets:original, language:en
 
 ---
 
